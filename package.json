@@ -1,0 +1,20 @@
+{
+  "name": "socket-learning-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "dev:server": "npm run -w @socket/server dev",
+    "dev:web": "npm run -w @socket/web dev",
+    "db:migrate": "npm run -w @socket/server db:migrate",
+    "build": "npm run -w @socket/shared build && npm run -w @socket/server build && npm run -w @socket/web build"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.3"
+  }
+}
